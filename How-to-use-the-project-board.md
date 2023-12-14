@@ -1,5 +1,3 @@
-# How to use the project board   
-   
 The project board is located at the "Project" tab in the repository ([https://github.com/orgs/PRIME-TU-Delft/projects](https://github.com/orgs/PRIME-TU-Delft/projects/7))   
 ## The Basics   
 The project board is used to give a visual overview for the progress of the Open LA Book applets project. The project is fully dependend on the issues in the repositoy. Status, Labels, Milestones and Assignees  determine the position of each issue on the project board. All current open issues are added to the board. New issues are automatically added to the "Todo" column of this board.   
