@@ -18,4 +18,5 @@ The **ready** column indicates if the developers consider
  * each of these applets in the book embedded
  * each applet reviewed by the PGG
 
+Ideally, a meeting to approve a chapter is scheduled 3 weeks before the start of the quarter where it will be used. This way, there is time to implement feedback and changes to the book (captions) if necessary.
 
